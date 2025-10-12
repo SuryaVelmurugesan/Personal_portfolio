@@ -32,10 +32,10 @@ export const ContactSection = () => {
 
     emailjs
       .send(
-        "service_jx3wu9q", // Replace with your actual EmailJS Service ID
-        "template_rk3q8k4", // Replace with your actual EmailJS Template ID
+        "service_wev37wf", // Replace with your actual EmailJS Service ID
+        "template_2z4fibe", // Replace with your actual EmailJS Template ID
         formData,
-        "KctloCx6HoMxzrd06" // Replace with your actual EmailJS Public Key
+        "wpi2sDX7LAnUKpf3o" // Replace with your actual EmailJS Public Key
       )
       .then(
         () => {
